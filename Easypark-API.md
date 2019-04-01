@@ -18,48 +18,59 @@ Please note that the lat/lon 1 coordinate needs to be top right relative to lat/
 **Response**:
 
 ```Json
-[
-    "id": "int",
-    "countryCode": "string",
-    "city": "string",
-    "address": {
-       "countryCode": "string",
-       "city": "string",
-       "postalCode": "string",
-       "street": "string",
-       "street2": "string",
-       "street3": "string",
-    },
-    "parkingOperatorId": "int",
-    "parkingOperatorName": "string",
-    "parkingOperatorStickerType": "string",
-    "areaNo": "int",
-    "areaName": "string",
-    "status": "string",
-    "areaType": "string",
-    "accessType": "string",
-    "ownerType": "string",
-    "penaltyType": "string",
-    "stickerInWindowType": "string",
-    "priceInfo": "string",
-    "preBookingArea": "string",
-    "availablityOnly": "boolean",
-    "multipleChoiceArea": "boolean",
-    "multipleChoiceAreaHeader": "string",
-    "gatedAnprAccess": "bool",
-    "logoUrl": "string",
-    "hasParkingStopNumbers": "bool",
-    "images": [],
-    "geoData": {
-        "geoJson": [
-           {
-               "coordinates": [
-                    [
-                    
-                    ],...
-               ] 
-           }
-        ]
+[  
+    {  
+        "id":"int",
+        "countryCode":"string",
+        "city":"string",
+        "address":{  
+            "countryCode":"string",
+            "city":"string",
+            "postalCode":"string",
+            "street":"string",
+            "street2":"string",
+            "street3":"string"
+        },
+        "parkingOperatorId":"int",
+        "parkingOperatorName":"string",
+        "parkingOperatorStickerType":"string",
+        "areaNo":"int",
+        "areaName":"string",
+        "status":"string",
+        "areaType":"string",
+        "accessType":"string",
+        "ownerType":"string",
+        "penaltyType":"string",
+        "stickerInWindowType":"string",
+        "priceInfo":"string",
+        "preBookingArea":"string",
+        "availablityOnly":"boolean",
+        "multipleChoiceArea":"boolean",
+        "multipleChoiceAreaHeader":"string",
+        "gatedAnprAccess":"bool",
+        "logoUrl":"string",
+        "hasParkingStopNumbers":"bool",
+        "images":[  
+
+        ],
+        "geoData":{  
+            "geoJson":[  
+
+            ],
+            "centroids":[  
+                {  
+                    "lat":"double",
+                    "lon":"double"
+                }
+            ],
+            "geomHashes":[  
+
+            ]
+        },
+        "allowLicensePlateChange":"bool",
+        "areaInSquareMeters":"int"
     }
 ]
 ```
+
+**Please note that the geoData object can differ in it's content as it can either just describe a point on the parkingarea or describe the entire parking area.**
