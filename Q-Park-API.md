@@ -32,11 +32,10 @@ Endpoint: [https://www.q-park.se/api/websitesearch/GetParkingFacilities](https:/
           "city": "string",
           "FormattedDistance": "string",
           "ID": "UUID?/string",
-          "GtmEComPrebookingAddToCardJson": "UUID?/string",
-          ... (Bunch of irelevant ECOM BS) ...
+          "GtmEComPrebookingAddToCardJson": "UUID?/string"
           }
     ]
 
 }
 ```
-
+The response also contains several other (for us) irrelevant ECOM BS.
