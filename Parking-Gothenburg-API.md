@@ -1,6 +1,6 @@
 The API for [ParkingGothenburg](https://www.parkeringgoteborg.se):
 
-**Request**: [https://www.parkeringgoteborg.se/api/parkings/besoksomraden?parkingtype=1&vehicletype=1](https://www.parkeringgoteborg.se/api/parkings/besoksomraden?parkingtype=1&vehicletype=1)
+**Request**: Get request at [https://www.parkeringgoteborg.se/api/parkings/besoksomraden?parkingtype=1&vehicletype=1](https://www.parkeringgoteborg.se/api/parkings/besoksomraden?parkingtype=1&vehicletype=1)
 
 **Please note that the response is ilformatted (missing linebreaks)**
 
