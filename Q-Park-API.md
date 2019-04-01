@@ -34,7 +34,9 @@ Endpoint: [https://www.q-park.se/api/websitesearch/GetParkingFacilities](https:/
           "ID": "UUID?/string",
           "GtmEComPrebookingAddToCardJson": "UUID?/string",
           ... (Bunch of irelevant ECOM BS) ...
+          }
     ]
+
 }
 ```
 
