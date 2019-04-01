@@ -14,3 +14,52 @@ So easypark is a bit different... They require an area given as two latitute / l
 ```
 
 Please note that the lat/lon 1 coordinate needs to be top right relative to lat/lon 2 on a northfacing map. This could also be described as (in sweden) lat1 > lat2, lon1 > lon2.
+
+**Response**:
+
+```Json
+[
+    "id": "int",
+    "countryCode": "string",
+    "city": "string",
+    "address": {
+       "countryCode": "string",
+       "city": "string",
+       "postalCode": "string",
+       "street": "string",
+       "street2": "string",
+       "street3": "string",
+    },
+    "parkingOperatorId": "int",
+    "parkingOperatorName": "string",
+    "parkingOperatorStickerType": "string",
+    "areaNo": "int",
+    "areaName": "string",
+    "status": "string",
+    "areaType": "string",
+    "accessType": "string",
+    "ownerType": "string",
+    "penaltyType": "string",
+    "stickerInWindowType": "string",
+    "priceInfo": "string",
+    "preBookingArea": "string",
+    "availablityOnly": "boolean",
+    "multipleChoiceArea": "boolean",
+    "multipleChoiceAreaHeader": "string",
+    "gatedAnprAccess": "bool",
+    "logoUrl": "string",
+    "hasParkingStopNumbers": "bool",
+    "images": [],
+    "geoData": {
+        "geoJson": [
+           {
+               "coordinates": [
+                    [
+                    
+                    ],...
+               ] 
+           }
+        ]
+    }
+]
+```
