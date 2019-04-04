@@ -43,7 +43,9 @@ Vidde: förslag backend i c#, backend strukturer upp datan för frontend
 De som har tillgång ska dela lite guides för programmeringsspråk
 
 Mötet beslutar att bordlägga omröstning:
+
 Adams förslag med Javascript:
+
 Backend and frontend:
 
 ## §5 Create a project pitch
