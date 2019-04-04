@@ -11,38 +11,31 @@ Date: 2019-04-04
 
 # Meeting protocol for Team Weedle
 ## §1 Decide on agenda
-- §2 x
-- §3 x
-- §4 x
-- §5 x
-- §6 x
-- §7 x
-- §8 Other questions
-- §9 Discuss agenda for the next meeting
+- §2 Accept mockup and Business Model Canvas?
+- §3 Demo of Azuredevops and GitHub to handle user stories
+- §4 Discuss framework
+- §5 Create a project pitch
+- §6 Other questions
+- §7 Discuss agenda for the next meeting
+- §8 Group reflection
 
-## §1 Item to discuss
+## §2 Accept mockup and Business Model Canvas?
 Text
 
-## §2 Item to discuss
+## §3 Demo of Azuredevops and GitHub to handle user stories
 Text
 
-## §3 Item to discuss
+## §4 Discuss framework
 Text
 
-## §4 Item to discuss
+## §5 Create a project pitch
 Text
 
-## §5 Item to discuss
+## §6 Other questions
 Text
 
-## §6 Item to discuss
+## §7 Discuss agenda for the next meeting
 Text
 
-## §7 Item to discuss
-Text
-
-## §8 Other questions
-Text
-
-## §9 Discuss agenda for the next meeting
+## §8 Group reflection
 Text
