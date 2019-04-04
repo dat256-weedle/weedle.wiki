@@ -44,7 +44,7 @@ De som har tillgång ska dela lite guides för programmeringsspråk
 
 
 
-Mötet beslutar att bordlägga omröstning:
+##### Mötet beslutar att bordlägga omröstning:
 
 Adams förslag med Javascript:
 
