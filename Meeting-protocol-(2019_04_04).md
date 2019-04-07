@@ -38,7 +38,7 @@ Vidde: Ej tekniskt möjligt med helhetslösning
 
 Mötet beslutar att använda ReactNative
 
-Vidde: förslag backend i c#, backend strukturer upp datan för frontend
+Vidde: Förslag backend i c#, backend strukturer upp datan för frontend
 
 De som har tillgång ska dela lite guides för programmeringsspråk
 
@@ -46,7 +46,7 @@ De som har tillgång ska dela lite guides för programmeringsspråk
 
 ##### Mötet beslutar att bordlägga omröstning:
 
-Adams förslag med Javascript:
+Adams förslag med JavaScript:
 
 Backend and frontend:
 
@@ -57,7 +57,7 @@ Teif och Oscar fixar pitch utifrån BMC
 ### 6.1 
 #### När ses?
 Bordet runt när alla kan ses
-Mötet beslutat att ses kl 9
+Mötet beslutat att ses kl. 9
 
 #### Vad ska vi göra?
 User stories 
