@@ -55,7 +55,6 @@ Parkaton:
 
 
 ## §6 Accept mockup and Business Model Canvas?
-Mockup might need to be slightly changed if we choose to use an app.
 Båda presenteras 4/4-19 men läggs upp i eftermiddag
 
 
