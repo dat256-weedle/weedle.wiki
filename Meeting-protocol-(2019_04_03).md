@@ -34,17 +34,17 @@ Gå igenom vilka datum folk är tillgängliga så folk känner att det är ok at
 
 
 ## §4 Application or webpage?
-Oscar förespråkar application förökad användarvänlighet 
+Oscar, förespråkar app för ökad användarvänlighet 
 Erik, konvertera hemsida till app
-Vidde, förespråkar hemsida för att kunna nå ut till alla och att alla i gruppen inte har android (som är gratis). Ökat värde för produktägare med hemsida, stor user base. 
-Adam, webbapplikationer som blir app vanligt, enklare med webbsida, kan serva allting. Presentera ReactiveX, för iOS, android, hemsida. 
-Teif, utveckla först android sen iOS, 
+Vidde, förespråkar hemsida för att kunna nå ut till alla och att alla i gruppen inte har Android (som är gratis). Ökat värde för produktägare med hemsida, stor användarbas. 
+Adam, webbapplikationer som blir app är vanligt, enklare med webbsida, kan serva allting. Presentera ReactiveX, för iOS, android, hemsida. 
+Teif, utveckla först Android sen iOS, 
  
 ##### Två alternativ:
 Mobil-app: 6 röster
 Webb-app: 
  
-Mötet besultar att slutprodukten ska vara en mobilbaserad applikation.
+Mötet beslutar att slutprodukten ska vara en mobilbaserad applikation.
 Beslutar om implementation imorgon 4/4-19
 
 
@@ -59,7 +59,7 @@ Båda presenteras 4/4-19 men läggs upp i eftermiddag
 
 
 ## §7 Shall we pitch our project idea on Friday?
-Pitch förbederds möte 4/4
+Pitch förbereds möte 4/4
 
 ## §8 Shall we decide on the frameworks for the project?
 GitHub för att hantera backlog, user stories, integrerat 
@@ -79,16 +79,16 @@ Avvakta med beslut om backend eller inte
 ## §9 Code conventions
 ### §9.1 The one who creates the pull requests also merges it
 Vidde presenterar förslaget. 
-Möte besultar ja
+Möte beslutar ja
 
 ### §9.2 TODO vs Exceptions
-Vidde förespråkar att inte använda todo, istället exception. 
+Vidde förespråkar att inte använda TODO, istället exception. 
 Beslut om att använda exception går accepteras
-Pontus förespråkar att vi i vissa fall ska använda todo
+Pontus förespråkar att vi i vissa fall ska använda TODO
 	Replik: använda issue istället
-LP lyftar ingen speciell fördel med todo
+LP lyftar ingen speciell fördel med TODO
 
-Förslag: Får ej mergea med not implemented, todo .. stryks
+Förslag: Får ej mergea med not implemented, TODO .. stryks
 	
 
 
@@ -104,5 +104,5 @@ Accept mockup and Business Model Canvas?
 Sätt ihop pitch 
 Dema azuredevops och GitHub för att hantera backlog
 Diskutera framework (React?)
-Gruppreflktion
+Gruppreflektion
 Other (när user strories)
