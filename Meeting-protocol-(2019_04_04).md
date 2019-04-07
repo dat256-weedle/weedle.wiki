@@ -54,12 +54,11 @@ Backend and frontend:
 Teif och Oscar fixar pitch utifrån BMC
 
 ## §6 Other questions
-### 6.1 
-#### När ses?
+### 6.1 När ska vi ses igen?
 Bordet runt när alla kan ses
 Mötet beslutat att ses kl. 9
 
-#### Vad ska vi göra?
+### 6.2 Vad ska vi göra?
 User stories 
 
 Workshop för få igång alla verktyg (GitHub, ReactNative)
