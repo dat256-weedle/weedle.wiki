@@ -44,7 +44,8 @@ Den som lyfter upp förslag till ändringar i det sociala kontraktet ansvarar f�
 ##### Vidde taggar developer/ user-stories
 
 ## §7 Decide on a time schedule for the week
-Onsdag 9:30 - 11:30 
-Torsdag: 10:00-12:00
+Onsdag 10:00 - 12:00 
+Torsdag: 10:00 - 12:00
 
 ## §8 Discuss agenda for the next meeting
+Inga punkter utöver standardpunkterna fastslogs.
