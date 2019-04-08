@@ -20,10 +20,11 @@ Date: 2019-04-08
 - §8 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+Upplevs att projektet går sakta. Lätt att försvinna in på sidospår. Många bollar i luften utan att några avslutas.
+Vidde ska länka artikel för GitFlow. Alla uppmanas att ställa frågor men även ta ansvar för att sätta sig in i tutorials. 
 
 ## §3 How are the members of the group feeling?
-Text
+Alla mår bra men vissa är lite trötta.
 
 ## §4 Proposition to change Personal- and group-conflicts in the social contract
 The old text: "If a personal conflict arises it should be resolved by the involved parties if possible. If the conflict is a problem for the group it will be resolved **with the whole group**."
@@ -32,14 +33,18 @@ Suggestion for new text: "If a personal conflict arises it should be resolved by
 
 Why: If a group member is unable (or don't want to) to meet up and resolve the problem then the problem can't be solved, since it requires the whole group. With the new proposition it will be easier to deal with such situations.
 
+#### Mötet beslutar om att godkänna propositionen
+
 ## §5 How should we update the social contract when decisions are made?
-Text
+Den som lyfter upp förslag till ändringar i det sociala kontraktet ansvarar för att lägga upp det  - givet att det godkänns vid möte
 
 ## §6 Other questions
-Text
+
+##### Förslag om GitHub workshop för att
+##### Vidde taggar developer/ user-stories
 
 ## §7 Decide on a time schedule for the week
-Text
+Onsdag 9:30 - 11:30 
+Torsdag: 10:00-12:00
 
 ## §8 Discuss agenda for the next meeting
-Text
