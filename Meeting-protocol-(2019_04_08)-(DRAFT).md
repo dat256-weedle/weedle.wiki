@@ -15,10 +15,9 @@ Date: 2019-04-08
 - §3 How are the members of the group feeling?
 - §4 Proposition to change Personal- and group-conflicts in the social contract
 - §5 How should we update the social contract when decisions are made?
-- §6 x
-- §7 Other questions
-- §8 Decide on a time schedule for the week
-- §9 Discuss agenda for the next meeting
+- §6 Other questions
+- §7 Decide on a time schedule for the week
+- §8 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -36,14 +35,11 @@ Why: If a group member is unable (or don't want to) to meet up and resolve the p
 ## §5 How should we update the social contract when decisions are made?
 Text
 
-## §6 x
+## §6 Other questions
 Text
 
-## §7 Other questions
+## §7 Decide on a time schedule for the week
 Text
 
-## §8 Decide on a time schedule for the week
-Text
-
-## §9 Discuss agenda for the next meeting
+## §8 Discuss agenda for the next meeting
 Text
