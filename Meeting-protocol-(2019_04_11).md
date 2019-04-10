@@ -16,7 +16,7 @@ Date: 2019-04-11
 - §4 How are the members of the group feeling?
 - §5 Group reflection
 - §6 Discuss and define a design document
-- §7 x
+- §7 Decide on responsibilities for Product- and Vice Product Owner
 - §8 Other questions
 - §9 Discuss agenda for the next meeting
 
@@ -35,8 +35,8 @@ Text
 ## §6 Discuss and define a design document
 A design document that reflect the project structure we want.
 
-## §7 Item to discuss
-Text
+## §7 Decide on responsibilities for Product- and Vice Product Owner
+This should be added to the social contract.
 
 ## §8 Other questions
 Text
