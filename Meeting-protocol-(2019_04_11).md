@@ -43,9 +43,14 @@ A design document that reflects the project structure we want.
 This should be added to the social contract.
 
 ## §8 Other questions
-Måndagens arbete ska fokusera på user stories
-Revidera social kontraktet med ny veckoplanering
-Ledigheter
+### §8.1 Shall the work on Monday focus on user stories?
+Det beslutas att det ska vara det.
+
+### §8.2 Modify the social contract with when we plan the week?
+Tas på nästa möte.
+
+### §8.3 How can we work on the Easter holiday?
+Tas på nästa möte.
 
 ## §9 Discuss agenda for the next meeting
 Linting
