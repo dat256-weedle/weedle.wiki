@@ -21,16 +21,20 @@ Date: 2019-04-11
 - §9 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+Projektet upplevs överlag gå bra. Långsamt men framåt.
 
 ## §3 How are the user stories proceeding, and does anyone need help?
-Text
+Mob-ex hjälp eftersöks - LP hoppar in och stöttar
+Tydligare definitioner för user stories
 
 ## §4 How are the members of the group feeling?
-Text
+Stämningen i gruppen är bra. Variationer med avseende på pigghet/trötthet
 
 ## §5 Group discussion
-Text
+Gruppreflektionen genomfördes.
+
+### - Övriga punkter bordlades till nästa möte
+
 
 ## §6 Discuss and define a design document
 A design document that reflect the project structure we want.
@@ -39,7 +43,9 @@ A design document that reflect the project structure we want.
 This should be added to the social contract.
 
 ## §8 Other questions
-Text
+Måndagens arbete ska fokusera på user stories
+Revidera social kontraktet med ny veckoplanering
+Ledigheter
 
 ## §9 Discuss agenda for the next meeting
-Text
+Linting
