@@ -37,7 +37,7 @@ Gruppreflektionen genomfördes.
 
 
 ## §6 Discuss and define a design document
-A design document that reflect the project structure we want.
+A design document that reflects the project structure we want.
 
 ## §7 Decide on responsibilities for Product- and Vice Product Owner
 This should be added to the social contract.
@@ -49,3 +49,4 @@ Ledigheter
 
 ## §9 Discuss agenda for the next meeting
 Linting
+Agenda §6-8 since there was no time to discuss them today.
