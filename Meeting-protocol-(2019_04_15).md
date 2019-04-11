@@ -21,9 +21,10 @@ Date: 2019-04-15
 - - §8.1 Documentation
 - - §8.2 Linting
 - - §8.3 Other code conventions
-- §9 Other questions
-- §10 Decide on a time schedule for the week
-- §11 Discuss agenda for the next meeting
+- §9 Shall we have an adjuster?
+- §10 Other questions
+- §11 Decide on a time schedule for the week
+- §12 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -53,11 +54,14 @@ Text
 ### §8.3 Other code conventions
 Text
 
-## §9 Other questions
+## §9 Shall we have an adjuster?
+An adjuster is a person that proof-reads the documents the secretary writes.
+
+## §10 Other questions
 Text
 
-## §10 Decide on a time schedule for the week
+## §11 Decide on a time schedule for the week
 Text
 
-## §11 Discuss agenda for the next meeting
+## §12 Discuss agenda for the next meeting
 Text
