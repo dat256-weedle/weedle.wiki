@@ -13,18 +13,22 @@ Date: 2019-04-15
 ## §1 Decide on agenda
 - §2 How is the project proceeding?
 - §3 How are the members of the group feeling?
-- §4 Discuss and define a design document
-- §5 Decide on responsibilities for Product- and Vice Product Owner
-- §6 Modify the social contract with when we plan the week?
-- §7 How can we work on the Easter holiday?
-- §8 Code conventions
-- - §8.1 Documentation
-- - §8.2 Linting
-- - §8.3 Other code conventions
-- §9 Shall we have an adjuster?
-- §10 Other questions
-- §11 Decide on a time schedule for the week
-- §12 Discuss agenda for the next meeting
+- §4 Group reflection
+- §5 Discuss and define a design document
+- §6 Decide on responsibilities for Product- and Vice Product Owner
+- §7 Set Definition of Done
+- §8 Modify the social contract when we plan the week?
+- §9 Code conventions
+- - §9.1 Documentation
+- - §9.2 Linting
+- - §9.3 How to name branches
+- - §9.4 Other code conventions
+- §10 Shall we have an adjuster?
+- §11 Writing relevant daily scrums
+- §12 How can we work on the Easter holiday?
+- §13 Other questions
+- §14 Decide on a time schedule for the week
+- §15 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -32,36 +36,48 @@ Text
 ## §3 How are the members of the group feeling?
 Text
 
-## §4 Discuss and define a design document
+## §4 Group reflection
 Text
 
-## §5 Decide on responsibilities for Product- and Vice Product Owner
+## §5 Discuss and define a design document
 Text
 
-## §6 Modify the social contract with when we plan the week?
+## §6 Decide on responsibilities for Product- and Vice Product Owner
 Text
 
-## §7 How can we work on the Easter holiday?
+## §7 Set Definition of Done
 Text
 
-## §8 Code conventions
-### §8.1 Documentation
+## §8 Modify the social contract when we plan the week?
 Text
 
-### §8.2 Linting
+## §9 Code conventions
+### §9.1 Documentation
 Text
 
-### §8.3 Other code conventions
+### §9.2 Linting
 Text
 
-## §9 Shall we have an adjuster?
+### §9.3 Other code conventions
+Text
+
+### §9.4 Other code conventions
+Text
+
+## §10 Shall we have an adjuster?
 An adjuster is a person that proof-reads the documents the secretary writes.
 
-## §10 Other questions
+## §11 Writing relevant daily scrums
 Text
 
-## §11 Decide on a time schedule for the week
+## §12 How can we work on the Easter holiday?
 Text
 
-## §12 Discuss agenda for the next meeting
+## §13 Other questions
+Text
+
+## §14 Decide on a time schedule for the week
+Text
+
+## §15 Discuss agenda for the next meeting
 Text
