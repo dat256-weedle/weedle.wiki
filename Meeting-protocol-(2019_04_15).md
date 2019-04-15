@@ -13,10 +13,7 @@ Date: 2019-04-15
 ## §1 Decide on agenda
 
 - §2 How is the project proceeding?
-Det går framåt och känns bra.
-
 - §3 How are the members of the group feeling?
-
 - §4 Group reflection
 - §5 Discuss and define a design document
 - §6 Decide on responsibilities for Product- and Vice Product Owner
@@ -35,53 +32,96 @@ Det går framåt och känns bra.
 - §15 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+Det går framåt och känns bra.
 
 ## §3 How are the members of the group feeling?
-Text
+LP, Pontus: Svårt att hitta tid till projektet pga mycket annat
+Övriga bra
 
 ## §4 Group reflection
-Text
+Kolla med Håkan/Jan om ok att lämna in gruppreflektion varje måndag.
 
 ## §5 Discuss and define a design document
-Text
+Component-diagram: Mer generiskt än UML
+Uppdatera i samband med gruppreflektion men Adam ska till nästa arbetsvecka kolla upp om det går att auto-generera.
+LP: skapa ett dokument som specar en enhetlig mapp-struktur, köra package-by-feature. Definiera i design-dokumentet.
 
 ## §6 Decide on responsibilities for Product- and Vice Product Owner
-Text
+Prioritera och välja ut user stories till varje sprint
+Godkänna  på sprint-demo att uppfyller acceptans-kriterier
+
+Vice tar över då produktägare är jävig pga eget skapade stories. 
+Huvud- och vice PO kan hålla diskussion om product backlog men huvud- PO har slutord. 
 
 ## §7 Set Definition of Done
-Text
+Vidde: fungera,  testad, PO-nöjd (uppfylla acceptans-kriterier), godkännas av övriga i gruppen
+Pontus: comments and clean code
+
+Mötet beslutar att DoD innefattar. 
+
+#### DoD:
+Uppfylla acceptans-kriterier
+Godkänd av PO
+Test-coverage
+Möta styleguides (clean code och dokumentation)
+
 
 ## §8 Modify the social contract when we plan the week?
-Text
+Adam, Teif, Oscar: Reviewas individuellt. 
+Mötespunkt every other week
+LP uppdaterar sociala kontraktet och ser till att det följer till idag beslutade punkter.
 
 ## §9 Code conventions
+
 ### §9.1 Documentation
-Text
+Adam: Dokumentera kod, t ex props etc för skapade komponenter
+
+Lathund: /**
+Ska upp i sociala kontraktet @LP
 
 ### §9.2 Linting
-Text
+LP: TSLint i nuläget, just nu ingen konsekvent kodstruktur. Extension prettier för att auto-formatera för gemensamt definierad struktur. 
 
-### §9.3 Other code conventions
-Text
+LP och Vidde kollar upp och fixar
+
+### §9.3 How to name branches
+Vidde: standardformat 
+- feature/(user_story_title) 
+- fix/ (bug_fix_title)
+- test/ (test_title)
+- docs/ (document_title)
+
+nya ord har bindestreck inga stora bokstäver 
+
+GitFlow-format
 
 ### §9.4 Other code conventions
-Text
+Inga i nuläget
 
 ## §10 Shall we have an adjuster?
 An adjuster is a person that proof-reads the documents the secretary writes.
 
+Mötet beslutar att inte tillsätta en formell roll som adjuster
+
 ## §11 Writing relevant daily scrums
-Text
+Endast skriva saker som explicit relaterar till kursen
 
 ## §12 How can we work on the Easter holiday?
-Text
+Ledigt från 18/4-2/5.
 
 ## §13 Other questions
-Text
+
+### Ansvar för Scrum master 
+Ta fram mötesagenda
+Hålla i möten
+Se till att alla deadlines efterlevs
+
+-- Uppdatera sociala kontraktet
+
+### Ansvar för Team 
 
 ## §14 Decide on a time schedule for the week
-Text
+No meeting this Thursday
 
 ## §15 Discuss agenda for the next meeting
-Text
+Vad har folk gjort under ledigheten
