@@ -11,8 +11,12 @@ Date: 2019-04-15
 
 # Meeting protocol for Team Weedle
 ## §1 Decide on agenda
+
 - §2 How is the project proceeding?
+Det går framåt och känns bra.
+
 - §3 How are the members of the group feeling?
+
 - §4 Group reflection
 - §5 Discuss and define a design document
 - §6 Decide on responsibilities for Product- and Vice Product Owner
