@@ -14,11 +14,10 @@ Date: x
 - §2 How is the project proceeding?
 - §3 How are the user stories proceeding, and does anyone need help?
 - §4 How are the members of the group feeling?
-- §5 Group reflection
+- §5 x
 - §6 x
-- §7 x
-- §8 Other questions
-- §9 Discuss agenda for the next meeting
+- §7 Other questions
+- §8 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -29,17 +28,14 @@ Text
 ## §4 How are the members of the group feeling?
 Text
 
-## §5 Group reflection
+## §5 Item to discuss
 Text
 
 ## §6 Item to discuss
 Text
 
-## §7 Item to discuss
+## §7 Other questions
 Text
 
-## §8 Other questions
-Text
-
-## §9 Discuss agenda for the next meeting
+## §8 Discuss agenda for the next meeting
 Text
