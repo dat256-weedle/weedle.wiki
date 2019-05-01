@@ -13,7 +13,7 @@ Date: x
 ## §1 Decide on agenda
 - §2 How is the project proceeding?
 - §3 How are the members of the group feeling?
-- §4 x
+- §4 Group reflection
 - §5 x
 - §6 x
 - §7 Other questions
@@ -26,7 +26,7 @@ Text
 ## §3 How are the members of the group feeling?
 Text
 
-## §4 Item to discuss
+## §4 Group reflection
 Text
 
 ## §5 Item to discuss
