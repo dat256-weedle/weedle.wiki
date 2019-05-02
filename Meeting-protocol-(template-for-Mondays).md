@@ -13,12 +13,11 @@ Date: x
 ## §1 Decide on agenda
 - §2 How is the project proceeding?
 - §3 How are the members of the group feeling?
-- §4 Group reflection
+- §4 x
 - §5 x
-- §6 x
-- §7 Other questions
-- §8 Decide on a time schedule for the week
-- §9 Discuss agenda for the next meeting
+- §6 Other questions
+- §7 Decide on a time schedule for the week
+- §8 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -26,20 +25,17 @@ Text
 ## §3 How are the members of the group feeling?
 Text
 
-## §4 Group reflection
+## §4 Item to discuss
 Text
 
 ## §5 Item to discuss
 Text
 
-## §6 Item to discuss
+## §6 Other questions
 Text
 
-## §7 Other questions
+## §7 Decide on a time schedule for the week
 Text
 
-## §8 Decide on a time schedule for the week
-Text
-
-## §9 Discuss agenda for the next meeting
+## §8 Discuss agenda for the next meeting
 Text
