@@ -23,31 +23,57 @@ Date: 2019-05-02
 - §11 Discuss agenda for the next meeting
 
 ## §2 What work did we do during the holidays?
-Text
+User stories, reviews, backend stuff, holiday stuff, PRs
 
 ## §3 How is the project proceeding?
-Text
+Bra
 
 ## §4 How are the user stories proceeding, and does anyone need help?
-Text
+Bra
+
+Oscar o Teif behöver hjälp med arrays och props
+
+Pontus behöver hjälp med menyrad-komponent
 
 ## §5 How are the members of the group feeling?
-Text
+Bra
 
 ## §6 Decide on a reviewing process
-Text
+Nuläge: stillastående arbete pga att PRs inte godkänns
+
+
+Uppsamlingsdag för PR: tisdag
+Skriv i Slack när man lagt upp PR
+
+Process: Koden följer kodkonventioner
 
 ## §7 Discuss folder structure
-Text
+1. Src
+2a. Common
+2b. backend
+2c. usecase
+2d. type-.ts
+
+Adam lägger upp i sociala kontraktet: code conventions
 
 ## §8 Code concept: tslint in Travis
-Text
+Travis ska också checka formattering likt tslint.
+Fixas i nästa sprint.
 
 ## §9 Schedule to Monday
-Text
+8-9: Demo
+9-9:30: Review
+9:30 - 12: Grupp reflektion
+
+Lunch
+
+13-15: Sprint Planning
+15-16 (17?): Möte
 
 ## §10 Other questions
-Text
+Hur mycket ska man testa kod i backend?
+
+Individuella reflektioner inne senast 23:59 på söndag
 
 ## §11 Discuss agenda for the next meeting
-Text
+Utvärdera nya måndagsschemat
