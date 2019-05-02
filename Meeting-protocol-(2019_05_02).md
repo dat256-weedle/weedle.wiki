@@ -15,8 +15,12 @@ Date: 2019-05-02
 - §3 How is the project proceeding?
 - §4 How are the user stories proceeding, and does anyone need help?
 - §5 How are the members of the group feeling?
-- §6 Other questions
-- §7 Discuss agenda for the next meeting
+- §6 Decide on a reviewing process
+- §7 Discuss folder structure
+- §8 Code concept: tslint in Travis
+- §9 Schedule to Monday
+- §10 Other questions
+- §11 Discuss agenda for the next meeting
 
 ## §2 What work did we do during the holidays?
 Text
@@ -30,8 +34,20 @@ Text
 ## §5 How are the members of the group feeling?
 Text
 
-## §6 Other questions
+## §6 Decide on a reviewing process
 Text
 
-## §7 Discuss agenda for the next meeting
+## §7 Discuss folder structure
+Text
+
+## §8 Code concept: tslint in Travis
+Text
+
+## §9 Schedule to Monday
+Text
+
+## §10 Other questions
+Text
+
+## §11 Discuss agenda for the next meeting
 Text
