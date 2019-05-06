@@ -20,22 +20,34 @@ Date: 2019-05-06
 - §8 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+Konsensus: läget är bra 
 
 ## §3 How are the members of the group feeling?
-Text
+"fullt av evigt liv"
+Läget är bra hos all gruppmedlemmarna
 
 ## §4 Review the new Monday schedule
-Text
+Sprint planning: isch 2,5h
+Grupp reflektion: 3h
+
+Mer tid tid till sprint planning i schemat
+Att börja 8 är att föredra
+
+Nästa vecka: testa att dela upp arbetet med reflektionen och därefter gemensamt gå igenom det.
 
 ## §5 Should everyone have a working tslint?
-Text
+tslint depracated kan installeras - auto fix för tslint
+Förespråkas att skaffa
 
 ## §6 Other questions
-Text
+Delge extension-tips till övriga gruppmedlemmar
+
+LP fixar en grund-tips-lista
+Övriga medlemmar kan lägga till till denna listan. 
 
 ## §7 Decide on a time schedule for the week
-Text
+Möte på torsdag,
+Teif är i Stockholm
 
 ## §8 Discuss agenda for the next meeting
-Text
+Diskutera PRs och user stories
