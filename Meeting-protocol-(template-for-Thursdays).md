@@ -18,6 +18,7 @@ Date: x
 - §6 x
 - §7 Other questions
 - §8 Discuss agenda for the next meeting
+- §9 Book group room for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -38,4 +39,7 @@ Text
 Text
 
 ## §8 Discuss agenda for the next meeting
+Text
+
+## §9 Book group room for the next meeting
 Text
