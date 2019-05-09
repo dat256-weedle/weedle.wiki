@@ -22,28 +22,41 @@ Date: 2019-05-09
 - §10 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+Bra till jättebra.
 
 ## §3 How are the user stories proceeding, and does anyone need help?
-Text
+Adam är klar, övriga har kvar att påbörja sina
 
 ## §4 How are the members of the group feeling?
-Text
+Gruppmedlemmarna mår bra.
 
 ## §5 Discuss how the pull requests have come along
-Text
+Alla utom en kom upp under tisdagen, stor förbättring från tidigare.
+
+Förslag om att använda Rebase för att reducera antalet merge-conflicts. Viss skepticism om så är fallet. 
+Diskussion slutade i att inte använda Rebase. 
+
+Android funkar nu. 
+
+Demo för merge-conflicts under måndadsmötet
 
 ## §6 Discuss how the user stories have come along
-Text
+Adam är klar, övriga har kvar att påbörja sina.
+
+Alla ska fixa nya, reviderade tasks och acceptanskriterier
 
 ## §7 How do we book meeting rooms?
-Text
+Förslag: boka in vid slutet av varje föregående möte med fast mötespunkt
+
+Mötet godkänner, @Pontus lägger till ny mötesnpunkt
 
 ## §8 Apple maps vs google maps
-Text
 
 ## §9 Other questions
-Text
+User-stories till Adam
+Adam ska kolla hur man kan lösa performance-kart-dilemmat mellan Apple och Google
+
+Införa product backlog refinement-meeting
+Förslag att mötet ligger mellan 11-12 på torsdagar.
 
 ## §10 Discuss agenda for the next meeting
-Text
