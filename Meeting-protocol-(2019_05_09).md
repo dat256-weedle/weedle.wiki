@@ -16,8 +16,10 @@ Date: 2019-05-09
 - §4 How are the members of the group feeling?
 - §5 Discuss how the pull requests have come along
 - §6 Discuss how the user stories have come along
-- §7 Other questions
-- §8 Discuss agenda for the next meeting
+- §7 How do we book meeting rooms?
+- §8 Apple maps vs google maps
+- §9 Other questions
+- §10 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -34,8 +36,14 @@ Text
 ## §6 Discuss how the user stories have come along
 Text
 
-## §7 Other questions
+## §7 How do we book meeting rooms?
 Text
 
-## §8 Discuss agenda for the next meeting
+## §8 Apple maps vs google maps
+Text
+
+## §9 Other questions
+Text
+
+## §10 Discuss agenda for the next meeting
 Text
