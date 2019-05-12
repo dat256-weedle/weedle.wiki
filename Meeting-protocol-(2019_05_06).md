@@ -20,17 +20,17 @@ Date: 2019-05-06
 - §8 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
-Konsensus: läget är bra 
+Konsensus: läget är bra
 
 ## §3 How are the members of the group feeling?
 "fullt av evigt liv"
 Läget är bra hos all gruppmedlemmarna
 
 ## §4 Review the new Monday schedule
-Sprint planning: isch 2,5h
-Grupp reflektion: 3h
+Sprint planning: ungefär 2,5h
+Gruppreflektion: 3h
 
-Mer tid tid till sprint planning i schemat
+Mer tid till sprint planning i schemat
 Att börja 8 är att föredra
 
 Nästa vecka: testa att dela upp arbetet med reflektionen och därefter gemensamt gå igenom det.
@@ -43,7 +43,7 @@ Förespråkas att skaffa
 Delge extension-tips till övriga gruppmedlemmar
 
 LP fixar en grund-tips-lista
-Övriga medlemmar kan lägga till till denna listan. 
+Övriga medlemmar kan lägga till denna listan. 
 
 ## §7 Decide on a time schedule for the week
 Möte på torsdag,
