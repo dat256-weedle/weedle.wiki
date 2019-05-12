@@ -31,7 +31,7 @@ Bra
 ## §4 How are the user stories proceeding, and does anyone need help?
 Bra
 
-Oscar o Teif behöver hjälp med arrays och props
+Oscar och Teif behöver hjälp med arrays och props
 
 Pontus behöver hjälp med menyrad-komponent
 
@@ -57,13 +57,13 @@ Process: Koden följer kodkonventioner
 Adam lägger upp i sociala kontraktet: code conventions
 
 ## §8 Code concept: tslint in Travis
-Travis ska också checka formattering likt tslint.
+Travis ska också checka formatering likt tslint.
 Fixas i nästa sprint.
 
 ## §9 Schedule to Monday
 8-9: Demo
 9-9:30: Review
-9:30 - 12: Grupp reflektion
+9:30 - 12: Gruppreflektion
 
 Lunch
 
