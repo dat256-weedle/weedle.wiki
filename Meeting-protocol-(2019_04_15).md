@@ -35,8 +35,8 @@ Date: 2019-04-15
 Det går framåt och känns bra.
 
 ## §3 How are the members of the group feeling?
-LP, Pontus: Svårt att hitta tid till projektet pga mycket annat
-Övriga bra
+LP, Pontus: Svårt att hitta tid till projektet pga. mycket annat.
+Övriga bra.
 
 ## §4 Group reflection
 Kolla med Håkan/Jan om ok att lämna in gruppreflektion varje måndag.
@@ -44,17 +44,17 @@ Kolla med Håkan/Jan om ok att lämna in gruppreflektion varje måndag.
 ## §5 Discuss and define a design document
 Component-diagram: Mer generiskt än UML
 Uppdatera i samband med gruppreflektion men Adam ska till nästa arbetsvecka kolla upp om det går att auto-generera.
-LP: skapa ett dokument som specar en enhetlig mapp-struktur, köra package-by-feature. Definiera i design-dokumentet.
+LP: Skapa ett dokument som specificerar en enhetlig mapp-struktur, köra package-by-feature. Definiera i design-dokumentet.
 
 ## §6 Decide on responsibilities for Product- and Vice Product Owner
 Prioritera och välja ut user stories till varje sprint
-Godkänna  på sprint-demo att uppfyller acceptans-kriterier
+Godkänna på sprint-demo att uppfyller acceptans-kriterier
 
 Vice tar över då produktägare är jävig pga eget skapade stories. 
 Huvud- och vice PO kan hålla diskussion om product backlog men huvud- PO har slutord. 
 
 ## §7 Set Definition of Done
-Vidde: fungera,  testad, PO-nöjd (uppfylla acceptans-kriterier), godkännas av övriga i gruppen
+Vidde: Koden ska fungera, vara testad, göra PO nöjd (uppfylla acceptans-kriterier), och godkännas av övriga i gruppen.
 Pontus: comments and clean code
 
 Mötet beslutar att DoD innefattar. 
@@ -68,7 +68,7 @@ Möta styleguides (clean code och dokumentation)
 
 ## §8 Modify the social contract when we plan the week?
 Adam, Teif, Oscar: Reviewas individuellt. 
-Mötespunkt every other week
+Mötespunkt varannan vecka.
 LP uppdaterar sociala kontraktet och ser till att det följer till idag beslutade punkter.
 
 ## §9 Code conventions
@@ -80,18 +80,18 @@ Lathund: /**
 Ska upp i sociala kontraktet @LP
 
 ### §9.2 Linting
-LP: TSLint i nuläget, just nu ingen konsekvent kodstruktur. Extension prettier för att auto-formatera för gemensamt definierad struktur. 
+LP: TSLint i nuläget, just nu ingen konsekvent kodstruktur. Extension Prettier för att auto-formatera för gemensamt definierad struktur. 
 
 LP och Vidde kollar upp och fixar
 
 ### §9.3 How to name branches
 Vidde: standardformat 
 - feature/(user_story_title) 
-- fix/ (bug_fix_title)
-- test/ (test_title)
-- docs/ (document_title)
+- fix/(bug_fix_title)
+- test/(test_title)
+- docs/(document_title)
 
-nya ord har bindestreck inga stora bokstäver 
+Nya ord har bindestreck, inga stora bokstäver.
 
 GitFlow-format
 
