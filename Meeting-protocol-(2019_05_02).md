@@ -49,9 +49,13 @@ Process: Koden följer kodkonventioner
 
 ## §7 Discuss folder structure
 1. Src
+
 2a. Common
+
 2b. backend
+
 2c. usecase
+
 2d. type-.ts
 
 Adam lägger upp i sociala kontraktet: code conventions
@@ -61,14 +65,17 @@ Travis ska också checka formatering likt tslint.
 Fixas i nästa sprint.
 
 ## §9 Schedule to Monday
-8-9: Demo
-9-9:30: Review
-9:30 - 12: Gruppreflektion
+8:00-9:00: Demo
+
+9:00-9:30: Review
+
+9:30 - 12:00: Gruppreflektion
 
 Lunch
 
-13-15: Sprint Planning
-15-16 (17?): Möte
+13:00-15:00: Sprint Planning
+
+15:00-16:00 (17?): Möte
 
 ## §10 Other questions
 Hur mycket ska man testa kod i backend?
