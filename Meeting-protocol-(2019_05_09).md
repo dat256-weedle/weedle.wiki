@@ -48,7 +48,7 @@ Alla ska fixa nya, reviderade tasks och acceptanskriterier
 ## §7 How do we book meeting rooms?
 Förslag: boka in vid slutet av varje föregående möte med fast mötespunkt
 
-Mötet godkänner, @Pontus lägger till ny mötesnpunkt
+Mötet godkänner, @Pontus lägger till ny mötespunkt
 
 ## §8 Apple maps vs google maps
 
