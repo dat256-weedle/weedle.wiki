@@ -19,19 +19,25 @@ Date: 2019-05-16
 - §7 Book group room for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+LP och oscar, lite problem med bug fix för removal.
+Pontus och Eric även vissa små problem.
+I övrigt bra för Adam, Vidde och Teif.
+
+Mötet beslutar om att slå ihop punkt 2 och 3.
 
 ## §3 How are the user stories proceeding, and does anyone need help?
-Text
+Se punkt 2
 
 ## §4 How are the members of the group feeling?
-Text
+Samtliga tycker det är bra.
 
 ## §5 Other questions
-Text
+### 5.1 Gemensam programmering 
 
 ## §6 Discuss agenda for the next meeting
-Text
+Planera in att skriva grupp reflektionen. 
+
+Ha sista sprinten som uppsamlingssprint. Inga nya features. 
 
 ## §7 Book group room for the next meeting
-Text
+Vidde har bokat.
