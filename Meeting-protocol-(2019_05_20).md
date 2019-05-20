@@ -3,7 +3,7 @@ Meeting moderator: Pontus Lindblom
 
 Secretary: Oscar Östberg
 
-Attendants: Adam Haux, Eric Carlsson, Erik Johnsson, Oscar Östberg, Pontus Lindblom, Teif Alsaid, Vidar Magnusson
+Attendants: Adam Haux, Erik Johnsson, Oscar Östberg, Pontus Lindblom, Teif Alsaid, Vidar Magnusson
 
 Date: 2019-05-20
 
@@ -20,22 +20,26 @@ Date: 2019-05-20
 - §8 Discuss agenda for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+Tyvärr många buggar introducerade men annars bra
 
 ## §3 How are the members of the group feeling?
-Text
+Konsensus bra
 
 ## §4 Plan for the final reflection
-Text
+Teif och Oscar startar upp
 
 ## §5 Should we have Thursday meetings?
-Text
+Konsensus: Ja
 
 ## §6 Other questions
-Text
+Gemensam avslutningsmiddag på Gyllene Prag
 
 ## §7 Decide on a time schedule for the week
-Text
+Alla jobbar individuellt
 
 ## §8 Discuss agenda for the next meeting
-Behöver vi träffas för att förbereda presentationen?
+Behöver vi träffas för att förbereda presentationen? Punkten stryks
+
+Mergea in veckans sprint
+ 
+Se över helheten av applikationen
