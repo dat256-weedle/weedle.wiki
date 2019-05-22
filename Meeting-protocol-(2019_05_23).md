@@ -14,12 +14,11 @@ Date: 2019-05-23
 - §2 How is the project proceeding?
 - §3 How are the user stories proceeding, and does anyone need help?
 - §4 How are the members of the group feeling?
-- §5 Discuss the color of the top bar of the app
-- §6 Merge the week's sprint
-- §7 Evaluate the app as a whole
-- §8 Other questions
-- §9 Discuss agenda for the next meeting
-- §10 Book group room for the next meeting
+- §5 Merge the week's sprint
+- §6 Evaluate the app as a whole
+- §7 Other questions
+- §8 Discuss agenda for the next meeting
+- §9 Book group room for the next meeting
 
 ## §2 How is the project proceeding?
 Text
@@ -30,20 +29,17 @@ Text
 ## §4 How are the members of the group feeling?
 Text
 
-## §5 Discuss the color of the top bar of the app
+## §5 Merge the week's sprint
 Text
 
-## §6 Merge the week's sprint
+## §6 Evaluate the app as a whole
 Text
 
-## §7 Evaluate the app as a whole
+## §7 Other questions
 Text
 
-## §8 Other questions
+## §8 Discuss agenda for the next meeting
 Text
 
-## §9 Discuss agenda for the next meeting
-Text
-
-## §10 Book group room for the next meeting
+## §9 Book group room for the next meeting
 Text
