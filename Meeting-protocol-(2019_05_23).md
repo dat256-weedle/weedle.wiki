@@ -21,25 +21,31 @@ Date: 2019-05-23
 - §9 Book group room for the next meeting
 
 ## §2 How is the project proceeding?
-Text
+Det går bra.
 
 ## §3 How are the user stories proceeding, and does anyone need help?
-Text
+Det går bra. Vissa taska va inte tillräckligt specifika. 
 
 ## §4 How are the members of the group feeling?
-Text
+Alla mår bra med viss förekomst av trötthet.
 
 ## §5 Merge the week's sprint
-Text
+Flyttas ut till efter möte
 
 ## §6 Evaluate the app as a whole
-Text
+Flyttas ut till efter möte
 
 ## §7 Other questions
-Text
+
+### Coming meeting times
+Måndag 8- 
+Onsdag 13:15- (grupprum: 6215)
+
+### Färgerna på applikationen
+Mötet beslutar att byta färgschemat till det av Slack
 
 ## §8 Discuss agenda for the next meeting
-Text
+Stryks
 
 ## §9 Book group room for the next meeting
-Text
+Vidde har bokat rum
