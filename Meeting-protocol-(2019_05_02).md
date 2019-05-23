@@ -3,7 +3,7 @@ Meeting moderator: Pontus Lindblom
 
 Secretary: Oscar Östberg
 
-Attendants: Adam Haux, Eric Carlsson, Erik Johnsson, Oscar Östberg, Pontus Lindblom, Teif Alsaid, Vidar Magnusson
+Attendants: Adam Haux, Eric Carlsson, Erik Johnsson, Oscar Östberg, Pontus Lindblom, Teif Alsadi, Vidar Magnusson
 
 Date: 2019-05-02
 
